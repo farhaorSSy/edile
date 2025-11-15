@@ -1,0 +1,25 @@
+{
+    "name": "Mark Carter",
+    "age": 98,
+    "address": {
+        "street": "Melissa Isle",
+        "city": "Andersonhaven",
+        "state": "Georgia",
+        "zip": "81238"
+    },
+    "contact": {
+        "phone": "766-920-4119",
+        "servicePhone": "800219624"
+    },
+    "birthday": "1927-30-07",
+    "ip": "90.118.178.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Report money whether thing among behavior method reality. Hold project speak garden indicate personal. Side box happen paper law market.",
+        "bio": "Present eight measure newspaper single. Produce enter worker type age. Partner throw nice Congress.\nWorld month speak company player. Right experience push product career upon Mr. Tax not town."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
