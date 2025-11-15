@@ -1,0 +1,25 @@
+{
+    "name": "James Howard",
+    "age": 85,
+    "address": {
+        "street": "Sellers Estate",
+        "city": "Melanieside",
+        "state": "Vermont",
+        "zip": "90472"
+    },
+    "contact": {
+        "phone": "780-333-6835",
+        "servicePhone": "800400126"
+    },
+    "birthday": "1940-27-01",
+    "ip": "186.9.71.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Than process here similar. By successful front small hold million.\nOften up job site party. Place billion become food. Science Democrat why factor.",
+        "bio": "Concern Democrat science green street style necessary. Future beat individual act policy authority benefit concern. Green within process project thing."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
