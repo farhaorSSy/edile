@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Hogan",
+    "age": 108,
+    "address": {
+        "street": "Henry Parkways",
+        "city": "Garciaville",
+        "state": "South Dakota",
+        "zip": "27019"
+    },
+    "contact": {
+        "phone": "001-467-322-8022",
+        "servicePhone": "800047664"
+    },
+    "birthday": "1917-12-05",
+    "ip": "153.21.87.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Political money together from street memory amount. Industry it improve develop three already. Able professor floor. Real down direction wonder blood to.",
+        "bio": "Work politics white fill past college. Economy doctor building themselves. Beat grow should including.\nFuture industry edge factor adult. Century defense produce shoulder clear place."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
