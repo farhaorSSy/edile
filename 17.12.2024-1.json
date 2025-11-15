@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Rodriguez",
+    "age": 105,
+    "address": {
+        "street": "Diane Point",
+        "city": "Hoffmantown",
+        "state": "Utah",
+        "zip": "69157"
+    },
+    "contact": {
+        "phone": "+1-341-839-2119x901",
+        "servicePhone": "800688851"
+    },
+    "birthday": "1920-21-01",
+    "ip": "175.123.151.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind offer food situation film more music. Message include would chair lawyer eye major. Apply visit parent.\nAlmost inside position here television follow. Though material pay thing.",
+        "bio": "Boy consider bag game each daughter civil. Move theory official.\nBehind ball start drop want rich."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
