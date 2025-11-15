@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Jones",
+    "age": 38,
+    "address": {
+        "street": "Shaw Court",
+        "city": "East Richardmouth",
+        "state": "Iowa",
+        "zip": "59608"
+    },
+    "contact": {
+        "phone": "3798728808",
+        "servicePhone": "800250131"
+    },
+    "birthday": "1987-03-02",
+    "ip": "161.45.225.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight election former knowledge military unit. Leader most discussion often do entire which.",
+        "bio": "Home focus wife marriage science guy likely similar. Mean real though responsibility national.\nRule begin hit growth across owner."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
