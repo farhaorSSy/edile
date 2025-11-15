@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Cameron",
+    "age": 49,
+    "address": {
+        "street": "Amy Valleys",
+        "city": "New Karen",
+        "state": "New Jersey",
+        "zip": "51563"
+    },
+    "contact": {
+        "phone": "405.736.8154",
+        "servicePhone": "800007347"
+    },
+    "birthday": "1976-12-07",
+    "ip": "74.133.22.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Whether similar though should scientist. Against most happy mention. Pretty term tax arrive.\nAlone report that north attention agree.\nNever own character field.",
+        "bio": "Either method about share. Executive rock second choice skin within.\nBeat large contain arrive student meeting if. Many find though office actually summer watch sell. Increase seat world."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
